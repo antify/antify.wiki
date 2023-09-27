@@ -1,3 +1,18 @@
+## CRUD
+
+### Create
+
+- While the initial request is loading the create entry form, all input are visible as skeletons
+- Sending request after user pressed save button or enter key:
+  - Before 
+    - Form gets validated an shows errors in the specific input
+  - While 
+    - All inputs are disabled
+  - After
+    - The user get navigated to the edit page
+    - The listing table get refreshed
+
+
 ## Error Handling
 
 ### Handling API Responses
